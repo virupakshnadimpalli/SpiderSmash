@@ -1,3 +1,3 @@
-# ModsInMaking
+# Spider Smash
 
-A Hollow Knight: Silksong mod.
+Silksong Mod implementing a Super Smash Bros alternative game with multiplayer capability and wide range of characters.
