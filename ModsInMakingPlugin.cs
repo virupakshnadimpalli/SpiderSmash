@@ -2,6 +2,7 @@ using BepInEx;
 using UnityEngine;
 
 // Keep the template's [BepInAutoPlugin] or [BepInPlugin(...)] attribute here!
+[BepInPlugin("com.yourname.silksongsmash", "Silksong Smash", "1.0.0")]
 public partial class YourModPlugin : BaseUnityPlugin
 {
     private bool _showMenu = false;
